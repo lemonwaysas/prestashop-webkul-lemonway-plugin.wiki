@@ -90,7 +90,7 @@ Le marchands peut consulter ses 10 derniers virements et en effectuer autant qu'
 Pour cela, il clique sur le bouton **Nouveau virement** puis sélectionne son compte bancaire créditeur et la somme qu'il souhaite transférer.
 ```
 
-# Divers
+## Divers
 ```
 Actuellement, le wallet SC (principal) n'est pas alimenté automatiquement depuis le wallet temporaire. 
 Il vous faut donc le créditer manuellement.
