@@ -27,6 +27,8 @@ Depuis leur interface, vos marchands peuvent **créer leur wallet**, **enregistr
 Le module n'est pas encore disponible sur la place de marché des addons Prestashop.  
 Vous devez installer l'archive fournie par Lemonway depuis votre interface d'administration Prestashop.
 
+Ce module ne marche qu'avec [le module e-commerce LemonWay](https://github.com/lemonwaysas/prestashop-lemonway-plugin) et le module Marketplace de Webkul (disponible sur la place de marché des addons Prestashop). Donc il faut les installer avant.
+
 Pour cela, aller sur le menu `Module` puis en haut à droite cliquez sur `Ajouter un nouveau module`.  
 Un champs vous invitant à uploader l'archive doit apparaitre. Cliquez dessus et sélectionnez l'archi fournie (.zip) puis cliquez sur `Charger le module`.
 
