@@ -1,14 +1,14 @@
 La documentation a pour but d'expliquer le fonctionnement du module.  
-Les informations relative à prestashop se basent sur les versions 1.6 et supérieure.
-
+Les informations relative à Prestashop se basent sur les versions 1.6 et supérieure.
+**Ce module n'est compatible qu'avec la version 2.0.2 de Webkul Marketplace.**
 
 ## Fonctionnement du module
 
-Cet module adapte la méthode de paiement lemonway au système de marketplace.  
+Cet module adapte la méthode de paiement Lemon Way au système de marketplace.  
 
 Les wallets de vos marchands peuvent être créés automatiquement ou manuellement.
 ```
-Note: La méthode manuelle n'est pas encore implémentée dans l'interface d'amdministration.
+Note: La méthode manuelle n'est pas encore implémentée dans l'interface d'administration.
 Les vendeurs peuvent toujours créer leur wallet depuis leur compte.
 ```  
  
