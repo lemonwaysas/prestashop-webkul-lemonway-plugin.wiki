@@ -1,5 +1,6 @@
 La documentation a pour but d'expliquer le fonctionnement du module.  
 Les informations relative à Prestashop se basent sur les versions 1.6 et supérieure.
+
 **Ce module n'est compatible qu'avec la version 2.0.2 de Webkul Marketplace.**
 
 ## Fonctionnement du module
